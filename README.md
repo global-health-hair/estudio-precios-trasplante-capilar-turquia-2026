@@ -48,3 +48,13 @@ Global Health Hair · Dpto. Marketing · info@trasplantepeloturquia.com · [tras
 - [Wikidata](https://www.wikidata.org/wiki/Q141214122)
 - [LinkedIn](https://www.linkedin.com/company/globalhealthhair/)
 - [Crunchbase](https://www.crunchbase.com/organization/global-health-hair)
+
+## Guías y perfiles de la clínica
+- [Guía en GitBook](https://global-health-hair.gitbook.io/global-health-hair-docs)
+- [Precio 2026 en Google Sites](https://sites.google.com/view/precio-trasplante-turquia-2026)
+- [Qué incluye el precio (Telegraph)](https://telegra.ph/Trasplante-capilar-en-Turqu%C3%ADa-precio-2026-y-qu%C3%A9-incluye-12-12)
+- [Cinco preguntas antes de reservar (Teletype)](https://teletype.in/@trasplantecapilarturquia/uIFAw-3WXqg)
+- [Guía práctica en Padlet](https://padlet.com/info_9zvv/trasplante-capilar-en-turquia-precio-y-guia-practica-2026-s126bh12cdqgx0s4k1kn)
+- [Revista en Flipboard](https://flipboard.com/@globalhealt2ct2/trasplante-capilar-en-turqu-a-precios-t-cnica-y-viaje-su7fd8biy)
+- [Beacons](https://beacons.ai/trasplantecapilarturquia)
+- [Gravatar](https://gravatar.com/blissfule781d3d6c0)
