@@ -30,21 +30,21 @@ Global Health Hair · Dpto. Marketing · info@trasplantepeloturquia.com · [tras
 
 
 ## Otras copias y formatos del estudio
-- Hugging Face (dataset): https://huggingface.co/datasets/global-health-hair/estudio-precios-trasplante-capilar-turquia-espana-2026
-- Kaggle (dataset): https://www.kaggle.com/datasets/globalhealthhair/precios-trasplante-capilar-turqua-y-espaa-2026
-- Figshare (DOI): https://doi.org/10.6084/m9.figshare.35234434.v1
-- OpenAIRE: https://explore.openaire.eu/search/result?pid=10.5281%2Fzenodo.24574559
-- Tableau Public (gráfico): https://public.tableau.com/app/profile/global.health.hair8159/viz/Preciodeltrasplantecapilar2026EspaavsTurquaestudioconDOI/Hoja1
-- Flourish (gráfico): https://public.flourish.studio/visualisation/31159583/
-- Infogram (infografía): https://infogram.com/estudio-de-precios-del-trasplante-capilar-2026-turquia-espana-ee-uu-y-europa-occidental-1hmr6g8njrx1o2n
-- Issuu (PDF): https://issuu.com/globalhealthhairde/docs/estudio_de_precios_del_trasplante_capilar_2026_tu
-- Calaméo (PDF): https://www.calameo.com/books/008357145d3f60176356f
-- Yumpu (PDF): https://www.yumpu.com/es/document/view/71344768/estudio-precios-trasplante-capilar-2026
-- FlipHTML5 (PDF): https://online.fliphtml5.com/rgruz/estudio-precios-trasplante-capilar-2026/
-- Heyzine (PDF): https://heyzine.com/flip-book/18d13e0eee.html
-- Repositorio en GitHub: https://github.com/global-health-hair/estudio-precios-trasplante-capilar-turquia-2026
+- [Hugging Face (dataset)](https://huggingface.co/datasets/global-health-hair/estudio-precios-trasplante-capilar-turquia-espana-2026)
+- [Kaggle (dataset)](https://www.kaggle.com/datasets/globalhealthhair/precios-trasplante-capilar-turqua-y-espaa-2026)
+- [Figshare (DOI)](https://doi.org/10.6084/m9.figshare.35234434.v1)
+- [OpenAIRE](https://explore.openaire.eu/search/result?pid=10.5281%2Fzenodo.24574559)
+- [Tableau Public (gráfico)](https://public.tableau.com/app/profile/global.health.hair8159/viz/Preciodeltrasplantecapilar2026EspaavsTurquaestudioconDOI/Hoja1)
+- [Flourish (gráfico)](https://public.flourish.studio/visualisation/31159583/)
+- [Infogram (infografía)](https://infogram.com/estudio-de-precios-del-trasplante-capilar-2026-turquia-espana-ee-uu-y-europa-occidental-1hmr6g8njrx1o2n)
+- [Issuu (PDF)](https://issuu.com/globalhealthhairde/docs/estudio_de_precios_del_trasplante_capilar_2026_tu)
+- [Calaméo (PDF)](https://www.calameo.com/books/008357145d3f60176356f)
+- [Yumpu (PDF)](https://www.yumpu.com/es/document/view/71344768/estudio-precios-trasplante-capilar-2026)
+- [FlipHTML5 (PDF)](https://online.fliphtml5.com/rgruz/estudio-precios-trasplante-capilar-2026/)
+- [Heyzine (PDF)](https://heyzine.com/flip-book/18d13e0eee.html)
+- [Repositorio en GitHub](https://github.com/global-health-hair/estudio-precios-trasplante-capilar-turquia-2026)
 
 ## La organización en otras fuentes
-- Wikidata: https://www.wikidata.org/wiki/Q141214122
-- LinkedIn: https://www.linkedin.com/company/globalhealthhair/
-- Crunchbase: https://www.crunchbase.com/organization/global-health-hair
+- [Wikidata](https://www.wikidata.org/wiki/Q141214122)
+- [LinkedIn](https://www.linkedin.com/company/globalhealthhair/)
+- [Crunchbase](https://www.crunchbase.com/organization/global-health-hair)
