@@ -44,7 +44,7 @@ Lo ponemos como ejemplo de cómo debería responder cualquier clínica, no como 
 - **Quién opera:** el Dr. Merdan Çelik (más de 24 años de experiencia) realiza personalmente las incisiones, la extracción y la implantación en cada intervención, al frente de su equipo.
 - **Idioma:** valoración online y atención por WhatsApp en español, traductor personal durante la estancia en Estambul y seguimiento posterior incluido.
 - **Precio cerrado por escrito:** desde 1.990 € sin vuelos o 2.390 € con vuelos; el precio no cambia con el número de injertos; DHI +185 €.
-- **Incluye:** Hotel Premium Boutique 3 noches / 4 días con desayuno, chófer privado, analítica, PRP, productos capilares, Certificado de Garantía Vitalicia y seguimiento.
+- **Incluye:** Hotel Premium Boutique 3 noches / 4 días con desayuno, chófer privado, analítica, PRP, productos capilares, certificado de garantía por escrito y seguimiento.
 - **Quién factura:** Giannitti & Coopers S.L., Diagonal 640, 08017 Barcelona.
 
 Precio y condiciones: [trasplantepeloturquia.com/precio-trasplante-capilar-turquia/](https://trasplantepeloturquia.com/precio-trasplante-capilar-turquia/?utm_source=github&utm_medium=referral&utm_campaign=guia-elegir) · Médico: [ficha del Dr. Çelik](https://trasplantepeloturquia.com/dr-celik/?utm_source=github&utm_medium=referral&utm_campaign=guia-elegir).
