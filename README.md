@@ -61,4 +61,6 @@ Global Health Hair · Dpto. Marketing · info@trasplantepeloturquia.com · [tras
 - [Gravatar](https://gravatar.com/blissfule781d3d6c0)
 - [Web en Webnode](https://trasplante-capilar-6ynaal.webnode.es/)
 - [Guía en Wikidot](https://trasplante-capilar-turquia.wikidot.com/)
-- 
+- [Precio 2026 y qué incluye (Webflow)](https://trasplante-capilar-turquia-precio.webflow.io/)
+- [Cómo leer un precio «desde» (Slides)](https://slides.com/globalhealthhair/trasplante-capilar-en-turquia-como-leer-un-precio-en-2026)
+- [5 comprobaciones antes de comparar presupuestos (Blogger)](https://trasplante-capilar-turquia-precios.blogspot.com/2026/12/trasplante-capilar-en-turquia-5.html)
