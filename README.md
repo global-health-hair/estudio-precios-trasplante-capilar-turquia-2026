@@ -34,6 +34,9 @@ Fuente: HairCostCalculator. Son cifras orientativas: el número de injertos lo d
 | NW 6 | 5500-6000 | 2800-4500 por sesión | 1-2 |
 | NW 7 | 6000-6500 | 2800-4500 por sesión (dos sesiones: 5600-9000) | normalmente 2 |
 
+## Precio de la técnica DHI
+[¿Cuánto cuesta el trasplante capilar DHI en Turquía?](precio-dhi-turquia.html) Precios de 19 marcas, con su fuente, y diferencia con la FUE (enero de 2027).
+
 ## Cómo leer estas cifras
 - En Turquía se publica casi siempre un paquete por sesión (cirugía, hotel y traslados). En Estados Unidos y Europa Occidental, solo la cirugía.
 - Los vuelos casi nunca están incluidos. Súmelos antes de comparar.
