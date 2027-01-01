@@ -41,7 +41,7 @@ Busca reseñas en plataformas independientes, mira las negativas y cómo respond
 
 ## Un ejemplo con estos 9 puntos: Global Health Hair
 Lo ponemos como ejemplo de cómo debería responder cualquier clínica, no como comparación:
-- **Quién opera:** el Dr. Merdan Çelik (más de 24 años de experiencia) realiza personalmente las incisiones e implanta los injertos junto con su equipo en cada intervención.
+- **Quién opera:** el Dr. Merdan Çelik (más de 24 años de experiencia) realiza personalmente las incisiones e implanta los injertos junto con su equipo.
 - **Idioma:** valoración online y atención por WhatsApp en español, traductor personal durante la estancia en Estambul y seguimiento posterior incluido.
 - **Precio cerrado por escrito:** desde 1.990 € sin vuelos o 2.390 € con vuelos; el precio no cambia con el número de injertos; DHI +185 €.
 - **Incluye:** Hotel Premium Boutique 3 noches / 4 días con desayuno, chófer privado, analítica, PRP, productos capilares, certificado de garantía por escrito y seguimiento.
